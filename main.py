@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Revision 2026-12-12: validated writer note, trading logic unchanged.
 """Sharp Liquidity-Momentum Bot — Pump.fun 6h Paper Sprint (top 8 paid).
 
 Original pump.fun paper-trading bot for the agent-fun/replay/v2 protocol.
